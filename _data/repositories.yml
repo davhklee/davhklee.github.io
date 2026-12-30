@@ -1,14 +1,12 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - davhklee
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - davhklee/pulse-oximeter
+  - davhklee/simics_pq_crypto_extension
+  - davhklee/isomap_2D_mapping_Python
+  - davhklee/fast_stereo_disparity
+  - davhklee/machine_learning_RGB_compression
+  - davhklee/Twistar
