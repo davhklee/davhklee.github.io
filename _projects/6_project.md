@@ -1,9 +1,9 @@
 ---
 layout: page
-title: project 6
-description: a project with no image
-img:
-importance: 4
+title: Twistar
+description: This mobile application scrapes the web for Chinese and English song lyrics using RESTful backend cloud services, designed for karaoke pleasure and entertainment.
+img: assets/img/3.jpg
+importance: 6
 category: work
 ---
 

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: project 5
-description: a project with a background image
+title: machine_learning_RGB_compression
+description: Perform lossy image compression via color quantization using unsupervised K-means clustering.
 img: assets/img/1.jpg
-importance: 3
+importance: 5
 category: work
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: project 1
-description: with background image
+title: pulse-oximeter
+description: Portable USB pulse oximeter measures blood oxygen saturation (SpO2) and pulse rate, while using a USB connection to charge its battery or transfer recorded data to a computer.
 img: assets/img/12.jpg
 importance: 1
 category: work

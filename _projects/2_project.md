@@ -1,7 +1,7 @@
 ---
 layout: page
-title: project 2
-description: a project with a background image and giscus comments
+title: simics_pq_crypto_extension
+description: FOSS behavioral model of a HW security engine in Simics using public domain Crystals Dilithium and Kyber library for cryptography.
 img: assets/img/3.jpg
 importance: 2
 category: work

@@ -5,7 +5,7 @@ permalink: /projects/
 description: Welcome to my engineering gallery - a presentation of academic and homebrew projects showcasing my technical interests and track record of experiments.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [work]
 horizontal: false
 ---
 

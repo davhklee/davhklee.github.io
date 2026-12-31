@@ -1,7 +1,7 @@
 ---
 layout: page
-title: project 3 with very long name
-description: a project that redirects to another website
+title: isomap_2D_mapping_Python
+description: Isomap dimensionality reduction example showing 2D manifold unfolding via connected graphs and Dijkstra shortest path algorithm.
 img: assets/img/7.jpg
 redirect: https://www.wikipedia.org/
 importance: 3

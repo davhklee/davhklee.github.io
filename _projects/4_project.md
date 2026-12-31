@@ -1,9 +1,9 @@
 ---
 layout: page
-title: project 4
-description: another without an image
-img:
-importance: 3
+title: fast_stereo_disparity
+description: High-speed FPGA hardware accelerator using Altera HLS for low-latency stereo depth estimation and computer vision in autonomous driving.
+img: assets/img/3.jpg
+importance: 4
 category: work
 ---
 
