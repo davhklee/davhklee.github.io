@@ -6,7 +6,7 @@ description: Welcome to my engineering gallery - a presentation of academic and 
 nav: true
 nav_order: 3
 display_categories: [work]
-horizontal: true
+horizontal: false
 ---
 
 <!-- pages/projects.md -->
