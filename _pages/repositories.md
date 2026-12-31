@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+description: A curated collection of my repositories spanning structured academic engineering and hands-on homebrew projects built to test new ideas from the ground up.
 nav: true
 nav_order: 4
 ---
