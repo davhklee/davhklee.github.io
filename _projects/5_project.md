@@ -1,6 +1,6 @@
 ---
 layout: page
-title: machine_learning_RGB_compression
+title: Machine Learning RGB Compression
 description: Perform lossy image compression via color quantization using unsupervised K-means clustering.
 img: assets/img/1.jpg
 importance: 5

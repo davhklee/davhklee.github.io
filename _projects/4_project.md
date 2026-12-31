@@ -1,6 +1,6 @@
 ---
 layout: page
-title: fast_stereo_disparity
+title: Fast Stereo Disparity
 description: High-speed FPGA hardware accelerator using Altera HLS for low-latency stereo depth estimation and computer vision in autonomous driving.
 img: assets/img/3.jpg
 importance: 4

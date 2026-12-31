@@ -1,6 +1,6 @@
 ---
 layout: page
-title: simics_pq_crypto_extension
+title: Simics PQ Crypto Extension
 description: FOSS behavioral model of a HW security engine in Simics using public domain Crystals Dilithium and Kyber library for cryptography.
 img: assets/img/3.jpg
 importance: 2
