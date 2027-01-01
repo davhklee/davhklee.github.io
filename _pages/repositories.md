@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: A curated collection of my repositories spanning structured academic engineering and hands-on homebrew projects built to test new ideas from the ground up.
+description: A curated collection of my repositories from academia and homebrew engineering projects built to test new ideas from the ground up.
 nav: true
 nav_order: 4
 ---
