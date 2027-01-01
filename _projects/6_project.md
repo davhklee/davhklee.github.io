@@ -4,7 +4,7 @@ title: Twistar
 description: This mobile application scrapes the web for Chinese and English song lyrics using RESTful backend cloud services, designed for karaoke pleasure and entertainment.
 img: assets/img/p6.jpg
 importance: 6
-category: homebrew
+category: Homebrew
 ---
 
 <div align="center">

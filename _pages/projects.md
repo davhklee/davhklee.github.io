@@ -5,7 +5,7 @@ permalink: /projects/
 description: Stay tune for more project demo!
 nav: true
 nav_order: 3
-display_categories: [lecture, homebrew]
+display_categories: [Lecture, Homebrew]
 horizontal: false
 ---
 

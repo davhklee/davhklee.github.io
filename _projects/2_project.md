@@ -4,7 +4,7 @@ title: Simics Post-Quantum Crypto Extension
 description: FOSS behavioral model of a HW security engine in Simics using public domain Crystals Dilithium and Kyber library for cryptography.
 img: assets/img/p2.jpg
 importance: 2
-category: homebrew
+category: Homebrew
 ---
 
 # Simics Post-Quantum Cryptography (PQC) Behavioral Model
