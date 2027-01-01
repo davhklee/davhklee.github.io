@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Welcome to my engineering gallery - a presentation of academic and homebrew projects showcasing my technical interests and track record of experiments.
+description: Stay tune for more project demo!
 nav: true
 nav_order: 3
-display_categories: [work]
+display_categories: [lecture, homebrew]
 horizontal: false
 ---
 

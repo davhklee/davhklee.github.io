@@ -4,7 +4,7 @@ title: Isomap 2D Mapping Python
 description: Isomap dimensionality reduction example showing 2D manifold unfolding via connected graphs and Dijkstra shortest path algorithm.
 img: assets/img/p3.jpg
 importance: 3
-category: work
+category: lecture
 ---
 
 # Isomap Dimensionality Reduction: Unfolding the Face Manifold
